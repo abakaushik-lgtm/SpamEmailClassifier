@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  spam-classifier:
+    build: .
+    image: abakaushik/spam-email-classifier:latest
+    container_name: spam_classifier_app
+    ports:
+      - "8501:8501"
+    restart: always

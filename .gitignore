@@ -5,5 +5,8 @@ __pycache__/
 .venv
 env/
 venv/
-.streamlit/
 .DS_Store
+
+# Ignore everything in .streamlit except config.toml
+.streamlit/*
+!.streamlit/config.toml
